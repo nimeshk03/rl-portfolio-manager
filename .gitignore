@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Data files
+data/
+*.pkl
+*.h5
+*.hdf5
+
+# Model files at root level
+/models/
+
+# Experiment model files (allow experiments/ but exclude model subdirs)
+experiments/*/models/
+
+# Logs and outputs
+*.log
+logs/
+tensorboard/
+*_tensorboard/
+runs/
+*.out
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+.Trash-*
+
+# Environment variables
+.env
+.env.local
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# API credentials (IMPORTANT - never commit!)
+config.py
